@@ -1,0 +1,1 @@
+# prog_practice1_krivoshchapov
